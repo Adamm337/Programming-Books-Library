@@ -1,0 +1,92 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #2b3452;
+}
+
+.register-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.register-card h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.register-card p {
+  text-align: center;
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.register-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.register-card label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.register-card input {
+  padding: 11px 14px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  color: #1a1a1a;
+  background: white;
+}
+
+.register-card input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74,144,226,0.12);
+}
+
+.register-card button {
+  padding: 12px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.register-card button:hover {
+  background: #357abd;
+}
+
+.auth-switch {
+  text-align: center;
+  font-size: 0.88rem;
+  color: #4a4540;
+  margin-top: 20px;
+}
+
+.auth-link {
+  color: #c8873a;
+  font-weight: 600;
+  text-decoration: none;
+}
+.auth-link:hover { text-decoration: underline; }
+
+@media (max-width: 480px) {
+  .register-card { margin: 0 16px; padding: 28px 20px; }
+}
