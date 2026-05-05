@@ -1,0 +1,72 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #2b3452;
+  color: #111827;
+}
+
+.title {
+  text-align: center;
+  font-size: 40px;
+  margin: 35px 0 15px;
+  color: #ffffff;
+}
+
+
+.books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #311f37;
+
+}
+
+.card p {
+  color: #604b63;
+}.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px;
+  flex-wrap: wrap;
+}
+
+.controls input,
+.controls select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+   color: #111827;
+  background: white;
+}
+.controls select option {
+  color: #111827;
+  background: white;
+}
+
+@media (max-width: 768px) {
+  .title  { font-size: 1.6rem; }
+  .books  { padding: 20px; }
+}
+
+@media (max-width: 600px) {
+  .title    { font-size: 1.3rem; }
+  .controls { flex-direction: column; align-items: center; }
+  .controls input,
+  .controls select { width: 90%; }
+  .books    { grid-template-columns: 1fr; padding: 12px; }
+}
